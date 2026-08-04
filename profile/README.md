@@ -1,6 +1,10 @@
+<p align="center">
+  <img src="https://sentienlabs.io/brand/social-2026/github/sentien-labs-github-readme-header-1280x320.png" alt="Sentien Labs — Profits up. Costs down. One customer at a time." width="100%">
+</p>
+
 # Sentien Labs
 
-Sentien Labs builds AI products, agent infrastructure, and practical workflow systems for operators, creators, and builders.
+Sentien Labs builds practical AI systems, focused products, and open-source tools for real operations. We publish working software and versioned source so the standard of work can be inspected—not merely claimed.
 
 ## Open Source
 
@@ -26,4 +30,6 @@ Please do not open public issues for secrets, data exposure, or vulnerabilities.
 
 - Website: [sentienlabs.io](https://sentienlabs.io)
 - GitHub: [github.com/sentien-labs](https://github.com/sentien-labs)
+- X: [@SentienLabs](https://x.com/SentienLabs)
+- LinkedIn: [Sentien Labs LLC](https://www.linkedin.com/in/sentien-labs-llc-75a6533b1/)
 - YouTube: [@SentienLabs](https://www.youtube.com/@SentienLabs)
